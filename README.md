@@ -4,7 +4,7 @@ A minimal Chrome theme in a calm, violet palette, by Miguel Euraque.
 
 A muted purple frame with a paler lavender toolbar and new tab page, and a cool gray for the text. It leans toward the deeper, berry-toned purple of blackberry juice instead of a bright violet.
 
-![Minimalist Blackberry Juice Theme Preview](images/preview.png)
+![Minimalist Blackberry Juice Theme Preview](images/preview.jpg)
 
 ![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg?style=flat-square)
 
